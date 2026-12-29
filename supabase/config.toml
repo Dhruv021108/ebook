@@ -1,0 +1,2 @@
+[functions.google-books]
+verify_jwt = true
